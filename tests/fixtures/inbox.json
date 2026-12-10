@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fixture-1",
+    "threadId": "fixture-event",
+    "subject": "Registration confirmed: Luma AI builders meetup",
+    "from": "Luma <calendar@lu.ma>",
+    "date": "2026-12-08T18:00:00Z",
+    "text": "Your registration is confirmed for the AI builders meetup. Meet founders and developers for coffee. This is a fictional QA message."
+  },
+  {
+    "id": "fixture-2",
+    "threadId": "fixture-event",
+    "subject": "Re: Luma AI builders meetup",
+    "from": "Alex <alex@example.com>",
+    "date": "2026-12-09T18:00:00Z",
+    "text": "Looking forward to the AI meetup. This is a fictional QA reply."
+  },
+  {
+    "id": "fixture-3",
+    "threadId": "fixture-design",
+    "subject": "Design newsletter: thoughtful typography",
+    "from": "Studio <studio@example.com>",
+    "date": "2026-11-12T18:00:00Z",
+    "text": "Design observations, typography, and creative tools. This is a fictional QA newsletter."
+  },
+  {
+    "id": "fixture-4",
+    "threadId": "fixture-outdoors",
+    "subject": "Trail club: weekend hiking invitation",
+    "from": "Trail <trail@example.com>",
+    "date": "2026-10-10T18:00:00Z",
+    "text": "Join our outdoor hiking group. This is a fictional invitation, not a registration."
+  },
+  {
+    "id": "fixture-5",
+    "threadId": "fixture-security",
+    "subject": "Literal HTML must remain text",
+    "from": "Safety <safety@example.com>",
+    "date": "2026-12-10T18:00:00Z",
+    "text": "<img src=x onerror=alert('unsafe')><script>alert('unsafe')</script> This must render as plain text."
+  }
+]
